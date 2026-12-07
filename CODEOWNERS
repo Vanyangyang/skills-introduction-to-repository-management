@@ -1,0 +1,5 @@
+# Application and student-data access
+/src/app.py                   @Vanyangyang
+/src/backend/database.py      @Vanyangyang
+/src/backend/routers/auth.py  @Vanyangyang
+/src/static/                  @Vanyangyang
